@@ -1,0 +1,69 @@
+
+1. Data structures
+2. Sorting
+3. Test sorting
+4. Searching
+5. Recursion
+6. Test searching
+7. Test recursion
+8. OOP
+9. Files
+10. Optimization
+11. Run tests
+0. Exit
+Choose: 8
+Telegram - 4.5
+Revenue: 0
+Minecraft - 4.8
+Revenue: 83880.0
+Spotify - 4.6
+Revenue: 0
+Discord - 4.3
+Revenue: 0
+Terraria - 4.9
+Revenue: 34930.0
+Shazam - 4.7
+Revenue: 0
+Notion - 4.7
+Revenue: 0
+Duolingo - 4.6
+Revenue: 0
+Calculator - 4.2
+Revenue: 0
+Stardew Valley - 4.9
+Revenue: 69860.0
+YouTube Music - 4.4
+Revenue: 0
+FluentFlow - 4.7
+Revenue: 0
+New version: 2.0
+New rating: 4.9
+Free apps:
+Telegram - 4.5
+Spotify - 4.6
+Discord - 4.3
+Shazam - 4.7
+Notion - 4.7
+Duolingo - 4.6
+Calculator - 4.2
+YouTube Music - 4.4
+FluentFlow - 4.7
+Top games:
+(10, 'Stardew Valley', 'Games', 4.9, 14000, 4.99)
+(2, 'Minecraft', 'Games', 4.9, 12000, 6.99)
+(5, 'Terraria', 'Games', 4.9, 7000, 4.99)
+Removed app: None
+
+1. Data structures
+2. Sorting
+3. Test sorting
+4. Searching
+5. Recursion
+6. Test searching
+7. Test recursion
+8. OOP
+9. Files
+10. Optimization
+11. Run tests
+0. Exit
+Choose: 0

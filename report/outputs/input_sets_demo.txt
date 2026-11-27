@@ -1,0 +1,94 @@
+============================================================
+Set 1 - main catalog from main.py (12 apps)
+============================================================
+Social
+Downloads: 24000
+Average rating: 4.4
+Games
+Downloads: 33000
+Average rating: 4.87
+Music
+Downloads: 81000
+Average rating: 4.6
+Productivity
+Downloads: 25000
+Average rating: 4.7
+Education
+Downloads: 32000
+Average rating: 4.6
+Utilities
+Downloads: 8000
+Average rating: 4.2
+[Task 1] Downloads by category: {'Social': 24000, 'Games': 33000, 'Music': 81000, 'Productivity': 25000, 'Education': 32000, 'Utilities': 8000}
+[Task 2] Sorted IDs: [10, 5, 2, 7, 12, 6, 8, 3, 1, 11, 4, 9]
+[Task 2] Comparisons: 66 Swaps: 10 Same as sorted(): True
+[Task 3] Linear search 'music': ['YouTube Music'] checked: 12
+[Task 3] ID 11 binary: ((11, 'YouTube Music', 'Music', 4.4, 45000, 0), 3) recursive: ((11, 'YouTube Music', 'Music', 4.4, 45000, 0), 3)
+[Task 3] ID 99 binary: (None, 4) recursive: (None, 4)
+[Task 4] Forecast for Telegram after 3 months: 22813.12
+[Task 4] Most downloaded: (11, 'YouTube Music', 'Music', 4.4, 45000, 0)
+[Task 5] Free apps: ['Telegram - 4.5', 'Spotify - 4.6', 'Discord - 4.3', 'Shazam - 4.7', 'Notion - 4.7', 'Duolingo - 4.6', 'Calculator - 4.2', 'YouTube Music - 4.4', 'FluentFlow - 4.7']
+[Task 5] Top 2: [(10, 'Stardew Valley', 'Games', 4.9, 14000, 4.99), (5, 'Terraria', 'Games', 4.9, 7000, 4.99)]
+[Task 7] Missing IDs up to 14 : [13, 14]
+
+============================================================
+Set 2 - small catalog (3 apps)
+============================================================
+Social
+Downloads: 15000
+Average rating: 4.5
+Games
+Downloads: 12000
+Average rating: 4.8
+Music
+Downloads: 18000
+Average rating: 4.6
+[Task 1] Downloads by category: {'Social': 15000, 'Games': 12000, 'Music': 18000}
+[Task 2] Sorted IDs: [2, 3, 1]
+[Task 2] Comparisons: 3 Swaps: 2 Same as sorted(): True
+[Task 3] Linear search 'craft': ['Minecraft'] checked: 3
+[Task 3] ID 2 binary: ((2, 'Minecraft', 'Games', 4.8, 12000, 6.99), 1) recursive: ((2, 'Minecraft', 'Games', 4.8, 12000, 6.99), 1)
+[Task 3] ID 4 binary: (None, 2) recursive: (None, 2)
+[Task 4] Forecast for Telegram after 3 months: 22813.12
+[Task 4] Most downloaded: (3, 'Spotify', 'Music', 4.6, 18000, 0)
+[Task 5] Free apps: ['Telegram - 4.5', 'Spotify - 4.6']
+[Task 5] Top 2: [(2, 'Minecraft', 'Games', 4.8, 12000, 6.99), (3, 'Spotify', 'Music', 4.6, 18000, 0)]
+[Task 7] Missing IDs up to 5 : [4, 5]
+
+============================================================
+Set 3 - new temporary catalog with equal ratings (5 apps)
+============================================================
+Photo
+Downloads: 1700
+Average rating: 4.25
+Games
+Downloads: 1800
+Average rating: 4.5
+Weather
+Downloads: 3000
+Average rating: 3.9
+[Task 1] Downloads by category: {'Photo': 1700, 'Games': 1800, 'Weather': 3000}
+[Task 2] Sorted IDs: [3, 2, 5, 1, 4]
+[Task 2] Comparisons: 10 Swaps: 3 Same as sorted(): True
+[Task 3] Linear search 'photo': ['Photo Lab', 'Photo Editor'] checked: 5
+[Task 3] ID 5 binary: ((5, 'Chess Kids', 'Games', 4.5, 900, 0), 3) recursive: ((5, 'Chess Kids', 'Games', 4.5, 900, 0), 3)
+[Task 3] ID 0 binary: (None, 2) recursive: (None, 2)
+[Task 4] Forecast for Photo Lab after 3 months: 760.44
+[Task 4] Most downloaded: (4, 'Weather Now', 'Weather', 3.9, 3000, 0)
+[Task 5] Free apps: ['Photo Lab - 4.0', 'Photo Editor - 4.5', 'Weather Now - 3.9', 'Chess Kids - 4.5']
+[Task 5] Top 2: [(3, 'Photo Editor', 'Photo', 4.5, 1200, 0), (2, 'Chess Pro', 'Games', 4.5, 900, 2.99)]
+[Task 7] Missing IDs up to 7 : [6, 7]
+
+============================================================
+[Task 6] Loading a temporary file with valid and invalid lines
+============================================================
+Apps loaded successfully
+Loading finished
+Loaded apps: ['Photo Lab - 4.0', 'Chess Pro - 4.5']
+Lines written to temp_errors.log:
+3;Broken;Games;7.5;100;0
+4;No downloads;Games;4.0;many;0
+5;Too;few;fields
+File not found
+Loading finished
+Missing file: None

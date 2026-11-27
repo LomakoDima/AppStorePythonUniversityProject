@@ -1,0 +1,34 @@
+
+1. Data structures
+2. Sorting
+3. Test sorting
+4. Searching
+5. Recursion
+6. Test searching
+7. Test recursion
+8. OOP
+9. Files
+10. Optimization
+11. Run tests
+0. Exit
+Choose: 4
+Enter app name: music
+[(11, 'YouTube Music', 'Music', 4.4, 45000, 0)]
+Comparisons: 12
+Enter app ID: 11
+Binary: ((11, 'YouTube Music', 'Music', 4.4, 45000, 0), 3)
+Recursive: ((11, 'YouTube Music', 'Music', 4.4, 45000, 0), 3)
+
+1. Data structures
+2. Sorting
+3. Test sorting
+4. Searching
+5. Recursion
+6. Test searching
+7. Test recursion
+8. OOP
+9. Files
+10. Optimization
+11. Run tests
+0. Exit
+Choose: 0

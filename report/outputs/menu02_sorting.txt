@@ -1,0 +1,42 @@
+
+1. Data structures
+2. Sorting
+3. Test sorting
+4. Searching
+5. Recursion
+6. Test searching
+7. Test recursion
+8. OOP
+9. Files
+10. Optimization
+11. Run tests
+0. Exit
+Choose: 2
+(10, 'Stardew Valley', 'Games', 4.9, 14000, 4.99)
+(5, 'Terraria', 'Games', 4.9, 7000, 4.99)
+(2, 'Minecraft', 'Games', 4.8, 12000, 6.99)
+(7, 'Notion', 'Productivity', 4.7, 25000, 0)
+(12, 'FluentFlow', 'Music', 4.7, 12000, 0)
+(6, 'Shazam', 'Music', 4.7, 6000, 0)
+(8, 'Duolingo', 'Education', 4.6, 32000, 0)
+(3, 'Spotify', 'Music', 4.6, 18000, 0)
+(1, 'Telegram', 'Social', 4.5, 15000, 0)
+(11, 'YouTube Music', 'Music', 4.4, 45000, 0)
+(4, 'Discord', 'Social', 4.3, 9000, 0)
+(9, 'Calculator', 'Utilities', 4.2, 8000, 0)
+Comparisons: 66
+Swaps: 10
+
+1. Data structures
+2. Sorting
+3. Test sorting
+4. Searching
+5. Recursion
+6. Test searching
+7. Test recursion
+8. OOP
+9. Files
+10. Optimization
+11. Run tests
+0. Exit
+Choose: 0

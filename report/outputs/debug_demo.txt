@@ -1,0 +1,23 @@
+Input: [1, 2, 4] n = 5
+Expected result: [3, 5]
+
+Step 1. Faulty version from the assignment: range(1, n)
+  DEBUG k = 1 | k in app_ids: True
+  DEBUG k = 2 | k in app_ids: True
+  DEBUG k = 3 | k in app_ids: False
+  DEBUG k = 4 | k in app_ids: True
+  DEBUG last k checked: 4 | expected last k: 5
+Result: [3]
+
+Step 2. Fixed version: range(1, n + 1)
+  DEBUG k = 1 | k in app_ids: True
+  DEBUG k = 2 | k in app_ids: True
+  DEBUG k = 3 | k in app_ids: False
+  DEBUG k = 4 | k in app_ids: True
+  DEBUG k = 5 | k in app_ids: False
+  DEBUG last k checked: 5 | expected last k: 5
+Result: [3, 5]
+
+Step 3. Project functions (optimization.py)
+find_missing_app_ids : [3, 5]
+optimized_missing_ids: [3, 5]

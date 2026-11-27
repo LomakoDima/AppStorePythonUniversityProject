@@ -1,0 +1,58 @@
+
+1. Data structures
+2. Sorting
+3. Test sorting
+4. Searching
+5. Recursion
+6. Test searching
+7. Test recursion
+8. OOP
+9. Files
+10. Optimization
+11. Run tests
+0. Exit
+Choose: 6
+
+Size: 1000
+Target: 1000
+Linear: 1000
+Binary: 10
+Recursive: 10
+Target: 1001
+Linear: 1000
+Binary: 10
+Recursive: 10
+
+Size: 10000
+Target: 10000
+Linear: 10000
+Binary: 14
+Recursive: 14
+Target: 10001
+Linear: 10000
+Binary: 14
+Recursive: 14
+
+Size: 100000
+Target: 100000
+Linear: 100000
+Binary: 17
+Recursive: 17
+Target: 100001
+Linear: 100000
+Binary: 17
+Recursive: 17
+
+1. Data structures
+2. Sorting
+3. Test sorting
+4. Searching
+5. Recursion
+6. Test searching
+7. Test recursion
+8. OOP
+9. Files
+10. Optimization
+11. Run tests
+0. Exit
+Choose: 0
